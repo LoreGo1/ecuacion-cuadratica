@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecuación Cuadrática</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Ecuación Cuadrática</h1>
+    <p>Lore García</p>
+</header>
+
+<nav>
+    <a href="#info">Información</a>
+    <a href="#resolver">Resolver</a>
+</nav>
+
+<section id="info">
+    <h2>¿Qué es una ecuación cuadrática?</h2>
+    <p>
+        Es una ecuación cuyo mayor exponente es 2.
+        Su forma general es:
+    </p>
+
+    <h3>ax² + bx + c = 0</h3>
+
+    <p>
+        a es el coeficiente de x², b es el coeficiente de x
+        y c es el término independiente.
+    </p>
+
+    <h2>Fórmula General</h2>
+    <h3>x = (-b ± √(b² - 4ac)) / 2a</h3>
+
+    <h2>Discriminante</h2>
+    <p>D = b² - 4ac</p>
+
+    <p>
+        Si D > 0 hay dos soluciones reales.<br>
+        Si D = 0 hay una solución real.<br>
+        Si D < 0 hay dos soluciones complejas.
+    </p>
+
+    <h2>Ejemplo</h2>
+    <p>
+        En x² - 5x + 6 = 0, las soluciones son:
+        x₁ = 3 y x₂ = 2.
+    </p>
+</section>
+
+<section id="resolver">
+    <h2>Resolver ecuación</h2>
+
+    <label>A:</label>
+    <input type="text" id="a">
+
+    <label>B:</label>
+    <input type="text" id="b">
+
+    <label>C:</label>
+    <input type="text" id="c">
+
+    <br><br>
+
+    <button onclick="calcular()">Calcular</button>
+
+    <p id="mensaje"></p>
+    <div id="resultado"></div>
+</section>
+
+<footer>
+    <p>Computación Aplicada</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
